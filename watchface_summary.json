@@ -1,9 +1,9 @@
 {
   "schema": 1,
-  "steps_count": 969,
-  "steps_sum": 3617235,
-  "stress_count": 969,
-  "stress_sum": 30320.0,
-  "through": "2026-12-04",
-  "through_day_start": 1796331600
+  "steps_count": 970,
+  "steps_sum": 3622210,
+  "stress_count": 970,
+  "stress_sum": 30350.0,
+  "through": "2026-12-05",
+  "through_day_start": 1796418000
 }
